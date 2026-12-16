@@ -85,6 +85,10 @@ const I18N = {
     demo_after_btn: "Después (arreglado)",
     demo_note: "Caso demostrativo propio, no es un cliente real. El código y el script de verificación están disponibles a pedido; con clientes reales comparto capturas solo con permiso.",
     demo_code: "Ver el código del demo",
+    demo_video_show: "Ver el video demo (90 s)",
+    demo_video_hide: "Ocultar video",
+    demo_video_fallback: "Tu navegador no puede reproducir el video.",
+    demo_video_download: "Descargar el video (MP4)",
     sec4_label: "PROCESO",
     process_title: "Cómo funciona",
     step1_title: "Me contás el bloqueo",
@@ -225,6 +229,10 @@ const I18N = {
     demo_after_btn: "After (fixed)",
     demo_note: "My own demo case, not a real client. The code and verification script are available on request; for real clients I only share screenshots with permission.",
     demo_code: "View the demo code",
+    demo_video_show: "Watch the 90-second demo video",
+    demo_video_hide: "Hide video",
+    demo_video_fallback: "Your browser can't play the video.",
+    demo_video_download: "Download the video (MP4)",
     sec4_label: "PROCESS",
     process_title: "How it works",
     step1_title: "You tell me what’s stuck",
@@ -439,6 +447,25 @@ function applyContactLinks() {
   }
 }
 
+function updateVideoLabel() {
+  const label = document.getElementById("video-toggle-label");
+  const toggle = document.getElementById("video-toggle");
+  if (!label || !toggle) return;
+  const open = toggle.getAttribute("aria-expanded") === "true";
+  label.textContent = t(open ? "demo_video_hide" : "demo_video_show");
+}
+
+function updateVideoTracks() {
+  const video = document.getElementById("demo-video");
+  if (!video) return;
+  video.querySelectorAll("track").forEach((track) => {
+    track.default = track.getAttribute("srclang") === currentLang;
+  });
+  Array.from(video.textTracks).forEach((track) => {
+    track.mode = track.language === currentLang ? "showing" : "disabled";
+  });
+}
+
 function applyLanguage(lang) {
   currentLang = lang === "en" ? "en" : "es";
   document.documentElement.lang = currentLang;
@@ -459,6 +486,8 @@ function applyLanguage(lang) {
 
   renderDemo();
   applyContactLinks();
+  updateVideoLabel();
+  updateVideoTracks();
   try {
     localStorage.setItem("rescate-lang", currentLang);
   } catch (error) {
@@ -474,6 +503,29 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
   });
+
+  const videoToggle = document.getElementById("video-toggle");
+  const videoWrap = document.getElementById("demo-video-wrap");
+  const demoVideo = document.getElementById("demo-video");
+  if (videoToggle && videoWrap && demoVideo) {
+    demoVideo.addEventListener("loadedmetadata", updateVideoTracks);
+    videoToggle.addEventListener("click", () => {
+      const willOpen = videoWrap.hidden;
+      videoWrap.hidden = !willOpen;
+      videoToggle.setAttribute("aria-expanded", String(willOpen));
+      updateVideoLabel();
+      if (willOpen) {
+        const playAttempt = demoVideo.play();
+        if (playAttempt && typeof playAttempt.catch === "function") {
+          playAttempt.catch(() => {
+            /* autoplay bloqueado: el usuario puede darle play */
+          });
+        }
+      } else {
+        demoVideo.pause();
+      }
+    });
+  }
 
   const beforeBtn = document.getElementById("demo-before-btn");
   const afterBtn = document.getElementById("demo-after-btn");

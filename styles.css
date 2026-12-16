@@ -660,9 +660,75 @@ p {
 
 /* Demo */
 
+.demo-video {
+  margin-top: 1.75rem;
+}
+
+.video-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 2.75rem;
+  padding: 0.6rem 1rem;
+  background: var(--paper-2);
+  color: var(--ink);
+  border: 1.5px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.video-toggle:hover {
+  background: var(--ink);
+  color: var(--paper-2);
+}
+
+.video-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 1.55rem;
+  height: 1.55rem;
+  background: var(--accent);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  font-size: 0.68rem;
+  line-height: 1;
+}
+
+.video-wrap {
+  margin-top: 1rem;
+  max-width: 920px;
+  border: 1.5px solid var(--line);
+  background: var(--ink);
+}
+
+.video-wrap video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0d0c0a;
+}
+
+.video-wrap p {
+  padding: 0.9rem 1rem;
+  color: var(--paper-2);
+  font-size: 0.9rem;
+}
+
+.video-wrap p a {
+  color: var(--paper-2);
+}
+
 .demo-switch {
   display: inline-flex;
-  margin-top: 2rem;
+  margin-top: 1.75rem;
   border: 1.5px solid var(--line);
   background: var(--paper-2);
 }

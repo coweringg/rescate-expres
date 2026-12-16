@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:03.925
+Hola. Esto es un demo propio, no es un cliente real.
+
+2
+00:00:03.925 --> 00:00:07.529
+Es una app de turnos que tiene tres fallos típicos:
+
+3
+00:00:07.529 --> 00:00:10.497
+un usuario puede ver las reservas de otro,
+
+4
+00:00:10.497 --> 00:00:13.818
+la configuración expone el secreto del webhook,
+
+5
+00:00:13.818 --> 00:00:16.856
+y el pago acepta cualquier monto sin firma.
+
+6
+00:00:17.756 --> 00:00:19.620
+Primero, el modo roto.
+
+7
+00:00:19.620 --> 00:00:24.280
+La verificación automática da cero de cuatro controles.
+
+8
+00:00:25.180 --> 00:00:29.214
+Ana recibe cuatro reservas cuando debería ver solo dos.
+
+9
+00:00:29.214 --> 00:00:32.808
+La configuración devuelve el secreto del webhook.
+
+10
+00:00:32.808 --> 00:00:36.402
+Y un pago sin firma deja una reserva como pagada.
+
+11
+00:00:37.302 --> 00:00:41.516
+Ahora, el modo arreglado. Cuatro de cuatro.
+
+12
+00:00:42.416 --> 00:00:46.307
+Las reservas quedan aisladas por usuario autenticado,
+
+13
+00:00:46.307 --> 00:00:49.757
+los secretos salen de la configuración pública,
+
+14
+00:00:49.757 --> 00:00:53.207
+y el webhook valida la firma y el monto exacto.
+
+15
+00:00:53.207 --> 00:00:56.510
+Sin firma o con monto incorrecto, se rechaza.
+
+16
+00:00:56.510 --> 00:00:59.667
+Con firma válida y monto exacto, se acepta.
+
+17
+00:01:00.567 --> 00:01:04.350
+Así trabajo. Diagnóstico gratis de quince minutos,
+
+18
+00:01:04.350 --> 00:01:06.923
+alcance y precio fijo por escrito,
+
+19
+00:01:06.923 --> 00:01:10.630
+y el arreglo sobre una copia o rama con respaldo.
+
+20
+00:01:10.630 --> 00:01:13.506
+Entrego con prueba de antes y después.
+
+21
+00:01:13.506 --> 00:01:17.818
+Si no resuelvo el bloqueo acordado, devuelvo el anticipo.
+
+22
+00:01:18.718 --> 00:01:25.542
+Si tu app hecha con Lovable, Bolt, Replit, Cursor o Claude Code está trabada, escribime.
+
+23
+00:01:25.542 --> 00:01:29.807
+La página y el código del demo están en la descripción.
+
+24
+00:01:29.807 --> 00:01:32.210
+Trabajo en español y en inglés.

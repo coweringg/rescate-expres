@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.250 --> 00:00:03.467
+Hi. This is my own demo, not a real client.
+
+2
+00:00:03.467 --> 00:00:06.982
+It's a booking app with three typical failures:
+
+3
+00:00:06.982 --> 00:00:10.049
+one user can see another user's bookings,
+
+4
+00:00:10.049 --> 00:00:12.892
+the config exposes the webhook secret,
+
+5
+00:00:12.892 --> 00:00:16.856
+and the payment accepts any amount with no signature.
+
+6
+00:00:17.756 --> 00:00:19.693
+First, broken mode.
+
+7
+00:00:19.693 --> 00:00:24.280
+The automated check reports zero out of four.
+
+8
+00:00:25.180 --> 00:00:29.605
+Ana receives four bookings when she should only see two.
+
+9
+00:00:29.605 --> 00:00:32.609
+The config returns the webhook secret.
+
+10
+00:00:32.609 --> 00:00:36.402
+And an unsigned payment marks a booking as paid.
+
+11
+00:00:37.302 --> 00:00:41.516
+Now, fixed mode. Four out of four.
+
+12
+00:00:42.416 --> 00:00:45.821
+Bookings are isolated per authenticated user,
+
+13
+00:00:45.821 --> 00:00:48.772
+secrets are removed from public config,
+
+14
+00:00:48.772 --> 00:00:53.084
+and the webhook validates the signature and exact amount.
+
+15
+00:00:53.084 --> 00:00:56.413
+Missing signature or wrong amount: rejected.
+
+16
+00:00:56.413 --> 00:00:59.667
+Valid signature and exact amount: accepted.
+
+17
+00:01:00.567 --> 00:01:03.802
+How I work: a free 15-minute diagnosis,
+
+18
+00:01:03.802 --> 00:01:06.207
+written scope and flat price,
+
+19
+00:01:06.207 --> 00:01:09.939
+and the fix on a copy or branch with backups.
+
+20
+00:01:09.939 --> 00:01:12.759
+I deliver with before/after proof.
+
+21
+00:01:12.759 --> 00:01:17.818
+If I can't fix the agreed blocker, you get your deposit back.
+
+22
+00:01:18.718 --> 00:01:25.996
+If your app built with Lovable, Bolt, Replit, Cursor or Claude Code is stuck, message me.
+
+23
+00:01:25.996 --> 00:01:29.757
+The page and demo code are in the description.
+
+24
+00:01:29.757 --> 00:01:32.210
+I work in Spanish and English.

@@ -185,6 +185,21 @@
         <h2 data-i18n="demo_title">Así se ve un rescate, antes y después</h2>
         <p class="section-intro" data-i18n="demo_intro">Armé una app de turnos de demostración con tres fallos típicos de vibe coding: un endpoint que devolvía las reservas de otro usuario, la configuración con el secreto del webhook expuesto y un webhook de pago que aceptaba cualquier monto sin firma. Esto es lo que reporta la verificación.</p>
 
+        <div class="demo-video">
+          <button type="button" class="video-toggle" id="video-toggle" aria-expanded="false" aria-controls="demo-video-wrap">
+            <span class="video-play" aria-hidden="true">▶</span>
+            <span id="video-toggle-label">Ver el video demo (90 s)</span>
+          </button>
+          <div class="video-wrap" id="demo-video-wrap" hidden>
+            <video id="demo-video" controls preload="metadata" playsinline width="1280" height="720" poster="video/poster.png">
+              <source src="video/demo-rescate-90s.mp4" type="video/mp4">
+              <track kind="captions" src="video/demo-rescate-90s.es.vtt" srclang="es" label="Español">
+              <track kind="captions" src="video/demo-rescate-90s.en.vtt" srclang="en" label="English">
+              <p><span data-i18n="demo_video_fallback">Tu navegador no puede reproducir el video.</span> <a href="video/demo-rescate-90s.mp4" download data-i18n="demo_video_download">Descargar el video (MP4)</a></p>
+            </video>
+          </div>
+        </div>
+
         <div class="demo-switch" role="group" aria-label="Vista del demo">
           <button type="button" class="demo-btn" id="demo-before-btn" aria-pressed="true" data-i18n="demo_before_btn">Antes (roto)</button>
           <button type="button" class="demo-btn" id="demo-after-btn" aria-pressed="false" data-i18n="demo_after_btn">Después (arreglado)</button>
