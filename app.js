@@ -379,7 +379,7 @@ function renderDemo() {
     : ["check_before_1", "check_before_2", "check_before_3", "check_before_4"]
   ).map((key) =>
     '<li class="' + (after ? "check-ok" : "check-fail") + '">' +
-    '<span class="mark" aria-hidden="true">' + (after ? "✓" : "✗") + "</span>" +
+        '<span class="mark" aria-hidden="true">' + (after ? "✓" : "✕") + "</span>" +
     "<span>" + t(key) + "</span></li>"
   ).join("");
 
