@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rescate Exprés — arreglo tu app hecha con IA en 24–48 h</title>
+  <meta name="description" content="Arreglo el bloqueo que no te deja publicar tu app hecha con IA (Lovable, Bolt, Replit, Cursor, Claude Code): deploy, auth, Supabase RLS, pagos. Precio fijo, 24–48 h.">
+  <meta name="theme-color" content="#f2ede1">
+  <meta property="og:title" content="Rescate Exprés — tu app hecha con IA, lista para publicar">
+  <meta property="og:description" content="Deploy, login, Supabase RLS, pagos o webhooks: un bloqueo, precio fijo, 24–48 h. Diagnóstico gratis de 15 min.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317140f'/%3E%3Cpath d='M8 22V10h8.5a4 4 0 0 1 1.2 7.8L22 22h-4l-3.6-4H12v4H8zm4-7h4a1.5 1.5 0 0 0 0-3h-4v3z' fill='%23f2ede1'/%3E%3Crect x='24' y='7' width='4' height='4' fill='%23e14b12'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Rescate Exprés — inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name" data-i18n="brand">Rescate Exprés</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#oferta" data-i18n="nav_offer">Oferta</a>
+        <a href="#demo" data-i18n="nav_demo">Demo</a>
+        <a href="#proceso" data-i18n="nav_process">Proceso</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot" aria-hidden="true"></span><span data-i18n="hero_kicker">Servicio independiente · apps hechas con IA</span></p>
+          <h1 data-i18n="hero_title">Tu app hecha con IA no está rota. Está trabada en un bloqueo.</h1>
+          <p class="lede" data-i18n="hero_lede">Arreglo en 24–48 h lo que no te deja publicar: deploy, login, Supabase RLS, pagos o webhooks. Precio fijo, alcance por escrito y una verificación que podés ver.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contacto" data-i18n="hero_cta">Contar mi bloqueo — diagnóstico gratis</a>
+            <a class="btn btn-ghost" href="#demo" data-i18n="hero_cta2">Ver un rescate (demo)</a>
+          </div>
+          <p class="micro" data-i18n="hero_micro">15 min sin costo · Si no puedo resolverlo, te lo digo antes de cobrar.</p>
+          <ul class="stack-list" aria-label="Herramientas">
+            <li>Lovable</li>
+            <li>Bolt</li>
+            <li>Replit</li>
+            <li>Cursor</li>
+            <li>Claude Code</li>
+            <li>Supabase</li>
+            <li>Stripe</li>
+          </ul>
+        </div>
+
+        <aside class="ticket" aria-label="Ticket de rescate de ejemplo">
+          <div class="ticket-head">
+            <span class="mono" data-i18n="ticket_label">RESCATE #001</span>
+            <span class="tag tag-warn" data-i18n="ticket_status">EN TALLER</span>
+          </div>
+          <dl class="ticket-rows">
+            <div class="ticket-row">
+              <dt data-i18n="ticket_symptom_label">Síntoma</dt>
+              <dd data-i18n="ticket_symptom">Deploy falla · RLS abierto · webhook caído</dd>
+            </div>
+            <div class="ticket-row">
+              <dt data-i18n="ticket_stack_label">Stack</dt>
+              <dd>Lovable + Supabase + Stripe</dd>
+            </div>
+            <div class="ticket-row">
+              <dt data-i18n="ticket_scope_label">Alcance</dt>
+              <dd data-i18n="ticket_scope">1 bloqueo · precio fijo</dd>
+            </div>
+            <div class="ticket-row">
+              <dt data-i18n="ticket_time_label">Plazo</dt>
+              <dd data-i18n="ticket_time">24–48 horas</dd>
+            </div>
+          </dl>
+          <div class="ticket-total">
+            <span class="mono" data-i18n="ticket_total_label">INVERSIÓN</span>
+            <strong>$99 <small data-i18n="ticket_total_note">USD · lanzamiento</small></strong>
+          </div>
+          <p class="ticket-note" data-i18n="ticket_note">Pagás 50% para reservar el cupo. Si no resuelvo el bloqueo acordado, te devuelvo el anticipo.</p>
+          <div class="barcode" aria-hidden="true"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="sintomas">
+      <div class="wrap">
+        <p class="sec-label"><span>01</span> <span data-i18n="sec1_label">SÍNTOMAS</span></p>
+        <h2 data-i18n="pains_title">¿Te suena alguno de estos?</h2>
+        <p class="section-intro" data-i18n="pains_intro">Las apps hechas con IA suelen funcionar en el demo y romperse con usuarios reales. Estos son los frenos que más veo.</p>
+        <div class="pains">
+          <article class="pain">
+            <span class="pain-num" aria-hidden="true">01</span>
+            <h3 data-i18n="pain1_title">El deploy falla y no sabés qué variable falta.</h3>
+            <p data-i18n="pain1_text">Anda en tu máquina, pero en producción no. Reviso build, entorno, dominio y logs.</p>
+          </article>
+          <article class="pain">
+            <span class="pain-num" aria-hidden="true">02</span>
+            <h3 data-i18n="pain2_title">Entrás y no ves tus datos (o ves los de otro).</h3>
+            <p data-i18n="pain2_text">Síntomas típicos de auth mal configurada o políticas RLS abiertas en Supabase.</p>
+          </article>
+          <article class="pain">
+            <span class="pain-num" aria-hidden="true">03</span>
+            <h3 data-i18n="pain3_title">Stripe cobra, pero el plan no se activa.</h3>
+            <p data-i18n="pain3_text">Webhooks que no llegan, firmas mal verificadas o eventos duplicados.</p>
+          </article>
+          <article class="pain">
+            <span class="pain-num" aria-hidden="true">04</span>
+            <h3 data-i18n="pain4_title">La IA arregla una cosa y rompe dos.</h3>
+            <p data-i18n="pain4_text">Hago un arreglo acotado, con prueba antes/después, sin tocar lo que ya funciona.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="oferta">
+      <div class="wrap">
+        <p class="sec-label"><span>02</span> <span data-i18n="sec2_label">OFERTA</span></p>
+        <h2 data-i18n="offer_title">Tres formas de trabajar</h2>
+        <p class="section-intro" data-i18n="offer_intro">Empezá por un bloqueo. Si tu app necesita más, te lo digo después del diagnóstico, antes de cobrarte.</p>
+        <div class="plans">
+          <article class="plan plan-featured">
+            <div class="plan-top">
+              <span class="tag tag-accent" data-i18n="plan1_badge">PRIMEROS 3 CLIENTES</span>
+              <h3 data-i18n="plan1_name">Rescate Exprés</h3>
+              <p class="plan-for" data-i18n="plan1_for">Para destrabar tu lanzamiento ya.</p>
+              <p class="plan-price">$99 <small data-i18n="plan1_price_note">USD · precio de lanzamiento (después $149)</small></p>
+            </div>
+            <ul class="plan-list">
+              <li data-i18n="plan1_f1">1 bloqueo concreto: deploy, auth, RLS, webhook o error que rompe un flujo</li>
+              <li data-i18n="plan1_f2">Diagnóstico + arreglo + verificación antes/después</li>
+              <li data-i18n="plan1_f3">Entrega en 24–48 h</li>
+              <li data-i18n="plan1_f4">Nota de qué se tocó y qué no</li>
+              <li data-i18n="plan1_f5">Si no lo resuelvo, te devuelvo el anticipo</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#contacto" data-i18n="plan1_cta">Reservar cupo</a>
+          </article>
+
+          <article class="plan">
+            <div class="plan-top">
+              <span class="tag" data-i18n="plan2_badge">PARA LANZAR EN SERIO</span>
+              <h3 data-i18n="plan2_name">Puesta a punto</h3>
+              <p class="plan-for" data-i18n="plan2_for">Para salir a producción con lo básico cubierto.</p>
+              <p class="plan-price" data-i18n="plan2_price">desde $499 <small>USD</small></p>
+            </div>
+            <ul class="plan-list">
+              <li data-i18n="plan2_f1">Hasta 3 bloqueos + revisión de seguridad básica</li>
+              <li data-i18n="plan2_f2">Deploy, auth y pagos funcionando</li>
+              <li data-i18n="plan2_f3">Checklist de lanzamiento y backups</li>
+              <li data-i18n="plan2_f4">3–5 días hábiles</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#contacto" data-i18n="plan2_cta">Consultar mi caso</a>
+          </article>
+
+          <article class="plan">
+            <div class="plan-top">
+              <span class="tag" data-i18n="plan3_badge">DESPUÉS DEL RESCATE</span>
+              <h3 data-i18n="plan3_name">Plan Cuidado</h3>
+              <p class="plan-for" data-i18n="plan3_for">Para que siga vivo cuando ya está publicado.</p>
+              <p class="plan-price">$99 <small data-i18n="plan3_price_note">USD / mes</small></p>
+            </div>
+            <ul class="plan-list">
+              <li data-i18n="plan3_f1">Backups y monitoreo básico</li>
+              <li data-i18n="plan3_f2">2 cambios chicos al mes</li>
+              <li data-i18n="plan3_f3">Soporte por email o WhatsApp en horario acordado</li>
+              <li data-i18n="plan3_f4">Sin permanencia mínima</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#contacto" data-i18n="plan3_cta">Hablar del plan</a>
+          </article>
+        </div>
+        <p class="fineprint" data-i18n="offer_note">Precios en USD. Dominio, hosting y créditos de IA se pagan aparte y quedan a tu nombre. El diagnóstico inicial de 15 min no se cobra.</p>
+      </div>
+    </section>
+
+    <section class="section" id="demo">
+      <div class="wrap">
+        <p class="sec-label"><span>03</span> <span data-i18n="sec3_label">DEMO</span></p>
+        <h2 data-i18n="demo_title">Así se ve un rescate, antes y después</h2>
+        <p class="section-intro" data-i18n="demo_intro">Armé una app de turnos de demostración con tres fallos típicos de vibe coding: un endpoint que devolvía las reservas de otro usuario, la configuración con el secreto del webhook expuesto y un webhook de pago que aceptaba cualquier monto sin firma. Esto es lo que reporta la verificación.</p>
+
+        <div class="demo-switch" role="group" aria-label="Vista del demo">
+          <button type="button" class="demo-btn" id="demo-before-btn" aria-pressed="true" data-i18n="demo_before_btn">Antes (roto)</button>
+          <button type="button" class="demo-btn" id="demo-after-btn" aria-pressed="false" data-i18n="demo_after_btn">Después (arreglado)</button>
+        </div>
+
+        <div class="demo-panel" id="demo-panel"></div>
+
+        <div class="demo-foot">
+          <p data-i18n="demo_note">Caso demostrativo propio, no es un cliente real. El código y el script de verificación están disponibles a pedido; con clientes reales comparto capturas solo con permiso.</p>
+          <p class="demo-code" id="demo-code" hidden><a href="#" target="_blank" rel="noopener" data-i18n="demo_code">Ver el código del demo</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="proceso">
+      <div class="wrap">
+        <p class="sec-label"><span>04</span> <span data-i18n="sec4_label">PROCESO</span></p>
+        <h2 data-i18n="process_title">Cómo funciona</h2>
+        <div class="steps">
+          <article class="step">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3 data-i18n="step1_title">Me contás el bloqueo</h3>
+            <p data-i18n="step1_text">15 min por mensaje o llamada. Stack, error exacto y qué ya probaste. Si no puedo ayudarte, te lo digo ahí mismo.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3 data-i18n="step2_title">Acordamos alcance y precio</h3>
+            <p data-i18n="step2_text">Un mensaje con qué voy a hacer, qué no incluye, plazo y precio. 50% para reservar el cupo; el resto al entregar.</p>
+          </article>
+          <article class="step">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3 data-i18n="step3_title">Arreglo, verifico y te muestro</h3>
+            <p data-i18n="step3_text">Trabajo sobre una copia o rama, con backup. Te entrego video o captura del antes/después y una nota de qué cambió.</p>
+          </article>
+        </div>
+        <div class="limits">
+          <h3 data-i18n="limits_title">Lo que no hago</h3>
+          <ul>
+            <li data-i18n="limits_1">No construyo apps nuevas de cero.</li>
+            <li data-i18n="limits_2">No hago guardias 24/7.</li>
+            <li data-i18n="limits_3">No agarro trabajos que no puedo resolver: si tu app necesita un rescate mayor, te lo digo antes de cobrar.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <p class="sec-label"><span>05</span> <span data-i18n="sec5_label">PREGUNTAS</span></p>
+        <h2 data-i18n="faq_title">Preguntas frecuentes</h2>
+        <div class="faq">
+          <details>
+            <summary data-i18n="q1">¿Y si no sé qué está roto?</summary>
+            <p data-i18n="a1">Normal. Me contás qué estabas haciendo cuando se rompió y qué error ves. El diagnóstico de 15 min es gratis y de ahí sale el alcance.</p>
+          </details>
+          <details>
+            <summary data-i18n="q2">¿Necesitás acceso a mi Supabase o a mi repo?</summary>
+            <p data-i18n="a2">Solo después de acordar alcance y precio. Pido el acceso mínimo, trabajo sobre una copia o rama y con backup de la base. Podés revocar el acceso al terminar.</p>
+          </details>
+          <details>
+            <summary data-i18n="q3">¿Trabajás con Lovable, Bolt, Replit, Cursor, Claude Code o v0?</summary>
+            <p data-i18n="a3">Sí, y también con Next.js, React, Node, Supabase, Stripe y sitios estáticos. Si tu app usa otra cosa, preguntá sin compromiso.</p>
+          </details>
+          <details>
+            <summary data-i18n="q4">¿Cómo cobrás?</summary>
+            <p data-i18n="a4">En trabajos directos: 50% adelantado y 50% al entregar, por PayPal, Stripe o Wise según tu país. En Upwork o Fiverr uso el sistema de pagos de la plataforma.</p>
+          </details>
+          <details>
+            <summary data-i18n="q5">¿Y si no lo podés arreglar?</summary>
+            <p data-i18n="a5">Si no logro reproducir o resolver el bloqueo acordado, te devuelvo el anticipo. Si veo que el problema es más grande que un bloqueo, te lo digo antes de empezar.</p>
+          </details>
+          <details>
+            <summary data-i18n="q6">¿Hacés sitios o apps nuevas?</summary>
+            <p data-i18n="a6">No es mi foco ahora. Sí hago landings express para negocios locales ($99–$149) y widgets interactivos para streamers. Contame qué necesitás y te digo si encaja.</p>
+          </details>
+          <details>
+            <summary data-i18n="q7">¿Trabajás en español e inglés?</summary>
+            <p data-i18n="a7">Sí, en los dos idiomas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="sec-label sec-label-light"><span>06</span> <span data-i18n="sec6_label">CONTACTO</span></p>
+          <h2 data-i18n="contact_title">¿Tu app está trabada? Contame en dos líneas.</h2>
+        </div>
+        <div class="contact-body">
+          <p data-i18n="contact_text">Escribime con estos tres datos: 1) qué herramienta usaste, 2) qué error o síntoma ves y 3) desde cuándo. Te respondo en menos de 24 h hábiles.</p>
+          <div class="contact-actions">
+            <a class="btn btn-accent" id="contact-email" href="mailto:tu@email.com" data-i18n="contact_email">Escribirme por email</a>
+            <a class="btn btn-light" id="contact-whatsapp" href="#" hidden data-i18n="contact_whatsapp">Escribirme por WhatsApp</a>
+            <a class="btn btn-light" id="contact-upwork" href="#" hidden target="_blank" rel="noopener">Upwork</a>
+            <a class="btn btn-light" id="contact-fiverr" href="#" hidden target="_blank" rel="noopener">Fiverr</a>
+          </div>
+          <p class="contact-micro" data-i18n="contact_micro">Diagnóstico de 15 min sin costo · Quedan 3 cupos a precio de lanzamiento.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p data-i18n="footer_legal">Rescate Exprés · Servicio independiente. No está afiliado a Lovable, Bolt, Replit, Cursor, Anthropic, Supabase ni Stripe. Las marcas mencionadas pertenecen a sus respectivos dueños.</p>
+      <p><span data-i18n="footer_updated">Actualizado diciembre 2026</span> · <a href="#top" data-i18n="back_top">Volver arriba</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
